@@ -1,0 +1,17 @@
+BYD TZ210 open motor model, version 1.0.0
+Copyright (c) 2026 Christoph Sachs
+
+This package (geometry, data, models, scripts and documentation) is licensed under the
+Creative Commons Attribution 4.0 International licence (CC BY 4.0).
+
+You may share and adapt the material for any purpose, also commercially, if you give
+appropriate credit, provide a link to the licence and indicate if changes were made.
+
+Cite as: C. Sachs, BYD TZ210 open motor model, version 1.0.0, Zenodo, 2026,
+doi: 10.5281/zenodo.25379973.
+
+Licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The package is a reconstruction from public data and stated assumptions. It contains no
+data of the manufacturer. BYD is a trademark of its owner, used here only to name the
+reconstructed motor. The material is provided as is, without warranty of any kind.

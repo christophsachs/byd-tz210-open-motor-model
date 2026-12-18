@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use these models or data, please cite them as below."
+type: dataset
+title: "BYD TZ210 open motor model: FEA geometry, operating map, PLECS and Simulink drive models"
+version: 1.0.0
+date-released: 2026-12-18
+doi: 10.5281/zenodo.25379973
+license: CC-BY-4.0
+repository-code: "https://github.com/christophsachs/byd-tz210-open-motor-model"
+authors:
+  - family-names: Sachs
+    given-names: Christoph
+    affiliation: "Institute for System Dynamics (ISYS), University of Stuttgart"
+keywords:
+  - traction motor
+  - permanent magnet synchronous machine
+  - high-speed electric machine
+  - finite element analysis
+  - PLECS
+  - Simulink
+  - electric vehicle
+  - open data
