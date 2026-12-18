@@ -1,0 +1,5 @@
+material,used_for,permeability,conductivity_S_per_m,Br_20C_T,mu_r_recoil,alpha_Br_per_K,Hc_20C_A_per_m,lamination_mm,stacking_factor,density_kg_per_m3,Kh_W_per_kg,Kc_W_per_kg,Ke_W_per_kg,note
+NO20_1200H,stator and rotor laminations,nonlinear: materials/NO20_1200H_BH.tab,1.695e+06,,,,,0.2,0.97,7650,0.0233,1.667e-05,0.0,"0.2 mm non-oriented electrical steel, bonded core, NO20-1200H curve for stator and rotor. iron loss fit p = kh f B^2 + kc (f B)^2 (W/kg) to typical NO20 values: 12 W/kg at 400 Hz / 1 T, 40 W/kg at 1 kHz / 1 T. No build factor"
+NdFeB,magnets,"linear, mu_r 1.05",667000,1.41,1.05,-0.0011,1.06861e+06,,,,,,,"sintered NdFeB, N50EH class data-sheet values (grade assumed). 8 axial segments of 18.1 mm. Magnetisation parallel, direction per magnet in the regions table. FEMM model at 100 C"
+Steel_1030,shaft,nonlinear: materials/Steel_1030_BH.tab,5.94e+06,,,,,,,,,,,"FEMM library curve 1030 Steel (hot rolled), shaft steel assumed"
+Copper_20C,conductors,"linear, mu_r 1.0",5.8e+07,,,,,,,,,,,alpha_R 0.00393 1/K

@@ -1,0 +1,139 @@
+{
+  "motor": "BYD_TZ210",
+  "title": "BYD TZ210 reconstruction, 30,511 rpm (6 poles, 72 slots, hairpin, dual-U rotor)",
+  "source_note": "open reconstruction from public data, FEMM 5 model, calibrated version of 2026-12-16",
+  "units": "mm, T, A/m, S/m, deg",
+  "pole_pairs": 3,
+  "poles": 6,
+  "slots": 72,
+  "stack_mm": 145.0,
+  "femm_depth_mm": 145.0,
+  "radii_mm": {
+    "stator_outer": 105.0,
+    "stator_bore": 70.9,
+    "rotor_outer": 69.7
+  },
+  "objects": {
+    "stator_core": 1,
+    "rotor_core": 1,
+    "magnet": 42,
+    "coil": 720,
+    "shaft": 1,
+    "housing": 0,
+    "air": 313
+  },
+  "angles": {
+    "d_axis_pole1_mech_deg": 0.0,
+    "d_axis_el_deg": 0.0,
+    "phase_axes_el_deg": {
+      "A": 225.0,
+      "B": 345.0,
+      "C": 105.0
+    },
+    "d_axis_minus_phaseA_el_deg": 135.0,
+    "slot1_centre_mech_deg": 2.5,
+    "note": "Angles in the global x-y frame of the files, counter-clockwise positive. Electrical = p x mechanical. Phase axis: direction of the stator field fundamental for a positive current in that phase. d-axis: centre of the N poles (outward magnetisation fundamental). Rotate the rotor by -d_axis_minus_phaseA_el_deg / p (mechanical) to put the d-axis on the phase-A axis."
+  },
+  "winding": {
+    "type": "72 slots, 6 poles, q = 4, 10 conductors per slot (hairpin). Layers 1 to 5 (yoke side) full-pitch belts, layers 6 to 10 (gap side) shifted by 2 slots: equivalent to a 5/6-pitch double layer (kw1 0.925)",
+    "connection": "star",
+    "parallel_paths": 6,
+    "turns_per_coil_side": 1,
+    "series_turns_per_phase": 20,
+    "conductor": "rectangular 2.82 x 1.18 mm copper (3.31 mm2), 0.15 mm liner, 0.09 mm enamel",
+    "phases": {
+      "A": "A",
+      "B": "B",
+      "C": "C"
+    },
+    "R_phase_DC_20C_ohm": 0.01045,
+    "R_phase_DC_120C_ohm": 0.01456,
+    "end_winding_length_per_turn_mm": 313,
+    "L_end_winding_uH": 10.48,
+    "maxwell": "stranded: 1 conductor per region, one winding per phase, 6 parallel branches. AC copper loss: solid conductors and an external circuit"
+  },
+  "conductors_per_phase": {
+    "C": {
+      "regions": 240,
+      "conductors_pos": 120,
+      "conductors_neg": 120
+    },
+    "B": {
+      "regions": 240,
+      "conductors_pos": 120,
+      "conductors_neg": 120
+    },
+    "A": {
+      "regions": 240,
+      "conductors_pos": 120,
+      "conductors_neg": 120
+    }
+  },
+  "magnet": {
+    "grade": "sintered NdFeB, N50EH class data-sheet values (grade assumed)",
+    "Br_20C_T": 1.41,
+    "mu_r": 1.05,
+    "alpha_Br_per_K": -0.0011,
+    "sigma_MSm": 0.667,
+    "segments": 8,
+    "segment_length_mm": 18.1,
+    "magnetization": "parallel, direction per magnet in the regions table",
+    "T_model_C": 100,
+    "T_cold_C": 20,
+    "clearance_per_side_mm": 0.1
+  },
+  "steel": {
+    "grade": "0.2 mm non-oriented electrical steel, bonded core, NO20-1200H curve for stator and rotor",
+    "sigma_MSm": 1.695,
+    "lamination_mm": 0.2,
+    "stacking": 0.97,
+    "density_kg_m3": 7650,
+    "kh_W_per_kg": 0.0233,
+    "kc_W_per_kg": 1.667e-05,
+    "ke_W_per_kg": 0.0,
+    "loss_note": "iron loss fit p = kh f B^2 + kc (f B)^2 (W/kg) to typical NO20 values: 12 W/kg at 400 Hz / 1 T, 40 W/kg at 1 kHz / 1 T. No build factor"
+  },
+  "reference_values": [
+    [
+      "psi_PM, magnets 100 C (fundamental, peak, per phase)",
+      "100.1 mVs"
+    ],
+    [
+      "Back-EMF, magnets 100 C, line to line per 1000 rpm",
+      "38.5 V rms"
+    ],
+    [
+      "Ld / Lq, secant at 87 A, incl. end winding 10.5 uH",
+      "181 / 672 uH"
+    ],
+    [
+      "Torque at id = -665.6 A, iq = 550.1 A (peak, magnets 100 C)",
+      "493.5 Nm"
+    ],
+    [
+      "Torque at id = -808.0 A, iq = 296.1 A",
+      "395.8 Nm"
+    ],
+    [
+      "Torque at id = -769.0 A, iq = 111.1 A",
+      "167.2 Nm"
+    ],
+    [
+      "Cogging torque, magnets 100 C",
+      "0.6 Nm peak to peak"
+    ]
+  ],
+  "reference_source": "FEMM 5 model of this package. Currents: amplitude-invariant dq, phase peak values, position-averaged flux maps",
+  "assumptions": [
+    "stator OD 210 mm from the type code, all other lengths traced from BYD renderings",
+    "stack length 145 mm (from the published masses)",
+    "air gap 1.2 mm (calibrated)",
+    "slot opening 1.4 mm, tooth tip height 1.05 mm",
+    "magnet clearance 0.10 mm per side (calibrated on a 3.0 kg magnet mass)",
+    "20 series turns, 6 parallel paths, layer shift of 2 slots",
+    "magnet grade, 8 axial magnet segments, shaft steel",
+    "no skew, no keyways, no end windings in the geometry",
+    "rotor position: d-axis of pole 1 on +x (tooth centre)"
+  ],
+  "femm_model": "femm/BYD_TZ210_one_pole_100C.fem (one pole, antiperiodic boundaries, magnets 100 C)"
+}
