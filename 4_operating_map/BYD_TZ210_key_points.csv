@@ -1,0 +1,7 @@
+point,n_rpm,T_Nm,T_em_Nm,P_mech_kW,P_em_kW,f_el_Hz,i_d_A,i_q_A,I_peak_A,U1_peak_V,m_945V,cos_phi,P_cu_kW,P_fe_kW,P_mech_loss_kW,eta_pct,source
+peak_torque,1000.0,493.427,493.522,51.672,51.681,50.0,-667.7,550.2,865.2,60.58,0.1110,0.8674,16.355,0.156,0.010,75.773,"direct calculation at the identified limits"
+580kW_14000rpm,14000.0,395.614,395.767,580.000,580.225,700.0,-813.2,295.4,865.2,523.05,0.9587,0.8873,18.050,4.010,0.225,96.300,"direct calculation at the identified limits"
+524kW_30000rpm,30000.0,166.794,167.161,524.000,525.151,1500.0,-783.6,106.0,790.8,523.05,0.9587,0.8979,20.100,11.822,1.151,94.063,"direct calculation at the identified limits"
+300kW_14000rpm,14000.0,204.628,204.781,300.000,300.225,700.0,-334.1,214.8,397.2,519.98,0.9530,0.9902,3.804,2.708,0.225,97.801,"operating map, I U cos_phi interpolated in the map"
+cruise_14kW,8371.7,15.969,16.084,14.000,14.101,418.6,-46.4,30.4,55.4,248.29,0.4551,0.7153,0.071,0.721,0.101,93.825,"operating map, I U cos_phi interpolated in the map"
+max_efficiency,13783.6,166.412,166.564,240.201,240.420,689.2,-245.5,199.7,316.5,522.44,0.9576,0.9895,2.408,2.579,0.219,97.878,"operating map, P_cu interpolated in the map, I U cos_phi interpolated in the map"
